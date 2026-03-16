@@ -3,32 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Alex Chen - Software Engineer & Cyber Security Engineer Portfolio">
-    <title>Grace | Software & Cyber Security Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <title>Grace Njoroge | Software & Cyber Security Engineer</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#" class="nav-logo">
-                <span class="logo-bracket">&lt;</span>G J<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span>
+                <span class="logo-bracket">&lt;</span>GN<span class="logo-bracket">/&gt;</span>
             </a>
-            <div class="nav-toggle" id="mobile-menu">
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
             </div>
-            <ul class="nav-menu">
-                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
         </div>
     </nav>
 
@@ -36,45 +32,59 @@
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-content">
+                <div class="hero-badge">Available for hire</div>
                 <p class="hero-greeting">Hello, I'm</p>
                 <h1 class="hero-title">Grace Njoroge</h1>
                 <h2 class="hero-subtitle">
-                    <span class="typing-text"></span><span class="cursor">|</span>
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="cursor">|</span>
                 </h2>
                 <p class="hero-description">
-                    Building secure, scalable software solutions. Specializing in full-stack development 
-                    and cybersecurity to protect and empower digital infrastructures.
+                    Dual-specialized engineer crafting secure, scalable systems. 
+                    I bridge the gap between robust software architecture and 
+                    bulletproof cybersecurity.
                 </p>
-                <!-- RANDOM PROFILE IMAGE -->
-                <div class="hero-profile">
-                    <img src="Snapchat-655649890.jpg" alt="Alex Chen" class="profile-img">
-                </div>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Work</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://x.com/Gracey386512" class="social-icon" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
                 </div>
             </div>
-            <div class="hero-graphic">
-                <div class="code-window">
-                    <div class="window-header">
-                        <div class="window-dot red"></div>
-                        <div class="window-dot yellow"></div>
-                        <div class="window-dot green"></div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="images/Snapchat-337916740.jpg" alt="Alex Chen" class="profile-img">
+                    <div class="image-glow"></div>
+                    <div class="floating-card card-1">
+                        <span class="card-icon">🔒</span>
+                        <span class="card-text">Security First</span>
                     </div>
-                    <div class="window-content">
-                        <pre><code><span class="code-keyword">const</span> <span class="code-variable">engineer</span> = {
-    <span class="code-property">name</span>: <span class="code-string">"Alex Chen"</span>,
-    <span class="code-property">role</span>: <span class="code-string">"Software & Security"</span>,
-    <span class="code-property">skills</span>: [<span class="code-string">"Secure Coding"</span>, 
-               <span class="code-string">"Penetration Testing"</span>],
-    <span class="code-property">passion</span>: <span class="code-string">"Protecting the digital world"</span>
-};</code></pre>
+                    <div class="floating-card card-2">
+                        <span class="card-icon">⚡</span>
+                        <span class="card-text">High Performance</span>
                     </div>
                 </div>
             </div>
         </div>
         <div class="scroll-indicator">
-            <div class="mouse"></div>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
         </div>
     </section>
 
@@ -82,43 +92,80 @@
     <section id="about" class="about">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <div class="section-line"></div>
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Engineering with <span class="highlight">Purpose</span></h2>
             </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="about-lead">
-                        I'm a passionate Software Engineer with a deep focus on Cybersecurity, 
-                        dedicated to creating robust applications that don't just work—they stay secure.
-                    </p>
-                    <p>
-                        With over 5 years of experience in the tech industry, I've developed a unique 
-                        perspective that bridges the gap between rapid development and security best practices.
-                    </p>
-                    <p>
-                        When I'm not hunting for vulnerabilities or building secure APIs, you'll find me 
-                        contributing to open-source security tools and writing technical blogs.
-                    </p>
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead">
+                            I'm not just a developer—I'm a guardian of digital infrastructure. 
+                            With expertise spanning both software engineering and cybersecurity, 
+                            I build systems that are as secure as they are scalable.
+                        </p>
+                        <p>
+                            My journey began with a fascination for how things work, which evolved 
+                            into an obsession with how to make them work <em>better</em> and 
+                            <em>safer</em>. Today, I help organizations navigate the complex 
+                            intersection of innovation and security.
+                        </p>
+                        <p>
+                            When I'm not coding or hunting vulnerabilities, you'll find me 
+                            contributing to open-source security tools, mentoring aspiring 
+                            engineers, or speaking at tech conferences about secure development 
+                            practices.
+                        </p>
+                    </div>
                     <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number">5+</span>
-                            <span class="stat-label">Years Experience</span>
+                        <div class="stat-item">
+                            <div class="stat-icon">💼</div>
+                            <div class="stat-info">
+                                <span class="stat-number" data-target="6">0</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
                         </div>
-                        <div class="stat">
-                            <span class="stat-number">50+</span>
-                            <span class="stat-label">Projects Completed</span>
+                        <div class="stat-item">
+                            <div class="stat-icon">🚀</div>
+                            <div class="stat-info">
+                                <span class="stat-number" data-target="75">0</span>
+                                <span class="stat-label">Projects Shipped</span>
+                            </div>
                         </div>
-                        <div class="stat">
-                            <span class="stat-number">20+</span>
-                            <span class="stat-label">Security Audits</span>
+                        <div class="stat-item">
+                            <div class="stat-icon">🛡️</div>
+                            <div class="stat-info">
+                                <span class="stat-number" data-target="25">0</span>
+                                <span class="stat-label">Security Audits</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">🏆</div>
+                            <div class="stat-info">
+                                <span class="stat-number" data-target="12">0</span>
+                                <span class="stat-label">Certifications</span>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <!-- RANDOM ABOUT IMAGE -->
-                <div class="about-image">
-                    <div class="image-wrapper">
-                        <div class="image-bg"></div>
-                        <img src="Snapchat-655649890.jpg" alt="Alex Chen working" class="about-photo">
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-dot red"></div>
+                            <div class="window-dot yellow"></div>
+                            <div class="window-dot green"></div>
+                            <span class="window-title">about_me.py</span>
+                        </div>
+                        <div class="window-content">
+                            <pre><code><span class="code-keyword">class</span> <span class="code-class">SecurityEngineer</span>:
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(self):
+        self.name = <span class="code-string">"Grace Njoroge"</span>
+        self.role = [<span class="code-string">"Developer"</span>, <span class="code-string">"Security"</span>]
+        self.stack = [<span class="code-string">"Python"</span>, <span class="code-string">"Go"</span>, <span class="code-string">"Rust"</span>]
+        self.focus = <span class="code-string">"Secure Architecture"</span>
+    
+    <span class="code-keyword">def</span> <span class="code-function">solve</span>(self, problem):
+        <span class="code-keyword">return</span> SecureSolution(problem)</code></pre>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -129,42 +176,42 @@
     <section id="skills" class="skills">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="section-line"></div>
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Technical <span class="highlight">Arsenal</span></h2>
             </div>
-            <div class="skills-grid">
+            <div class="skills-container">
                 <div class="skill-category">
                     <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                            </svg>
-                        </div>
+                        <div class="skill-icon">💻</div>
                         <h3>Software Development</h3>
                     </div>
                     <div class="skill-list">
                         <div class="skill-item">
-                            <span class="skill-name">JavaScript/TypeScript</span>
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>95%</span>
+                            </div>
                             <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
                         </div>
                         <div class="skill-item">
-                            <span class="skill-name">Python</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            <div class="skill-info">
+                                <span>TypeScript/JavaScript</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="92"></div></div>
                         </div>
                         <div class="skill-item">
-                            <span class="skill-name">Go</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Node.js</span>
+                            <div class="skill-info">
+                                <span>Go</span>
+                                <span>88%</span>
+                            </div>
                             <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
                         </div>
                         <div class="skill-item">
-                            <span class="skill-name">React/Vue</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">PostgreSQL/MongoDB</span>
+                            <div class="skill-info">
+                                <span>Rust</span>
+                                <span>82%</span>
+                            </div>
                             <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
                         </div>
                     </div>
@@ -172,57 +219,61 @@
 
                 <div class="skill-category">
                     <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                            </svg>
-                        </div>
+                        <div class="skill-icon">🔐</div>
                         <h3>Cyber Security</h3>
                     </div>
                     <div class="skill-list">
                         <div class="skill-item">
-                            <span class="skill-name">Penetration Testing</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="92"></div></div>
+                            <div class="skill-info">
+                                <span>Penetration Testing</span>
+                                <span>94%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="94"></div></div>
                         </div>
                         <div class="skill-item">
-                            <span class="skill-name">Security Auditing</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+                            <div class="skill-info">
+                                <span>Cloud Security</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
                         </div>
                         <div class="skill-item">
-                            <span class="skill-name">OWASP Top 10</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
+                            <div class="skill-info">
+                                <span>Incident Response</span>
+                                <span>87%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-width="87"></div></div>
                         </div>
                         <div class="skill-item">
-                            <span class="skill-name">Cryptography</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Network Security</span>
+                            <div class="skill-info">
+                                <span>Cryptography</span>
+                                <span>85%</span>
+                            </div>
                             <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Incident Response</span>
-                            <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
                         </div>
                     </div>
                 </div>
             </div>
-            
-            <div class="tools-section">
-                <h3 class="tools-title">Tools & Technologies</h3>
-                <div class="tools-grid">
-                    <span class="tool-tag">Docker</span>
-                    <span class="tool-tag">Kubernetes</span>
-                    <span class="tool-tag">AWS</span>
-                    <span class="tool-tag">Burp Suite</span>
-                    <span class="tool-tag">Wireshark</span>
-                    <span class="tool-tag">Metasploit</span>
-                    <span class="tool-tag">Nmap</span>
-                    <span class="tool-tag">Git</span>
-                    <span class="tool-tag">CI/CD</span>
-                    <span class="tool-tag">Linux</span>
-                    <span class="tool-tag">Terraform</span>
-                    <span class="tool-tag">Vault</span>
+
+            <div class="tech-stack">
+                <h3 class="stack-title">Tools & Technologies</h3>
+                <div class="tech-grid">
+                    <div class="tech-item"><span>Docker</span></div>
+                    <div class="tech-item"><span>Kubernetes</span></div>
+                    <div class="tech-item"><span>Terraform</span></div>
+                    <div class="tech-item"><span>AWS</span></div>
+                    <div class="tech-item"><span>Azure</span></div>
+                    <div class="tech-item"><span>Burp Suite</span></div>
+                    <div class="tech-item"><span>Metasploit</span></div>
+                    <div class="tech-item"><span>Wireshark</span></div>
+                    <div class="tech-item"><span>Splunk</span></div>
+                    <div class="tech-item"><span>ELK Stack</span></div>
+                    <div class="tech-item"><span>Vault</span></div>
+                    <div class="tech-item"><span>Consul</span></div>
+                    <div class="tech-item"><span>PostgreSQL</span></div>
+                    <div class="tech-item"><span>MongoDB</span></div>
+                    <div class="tech-item"><span>Redis</span></div>
+                    <div class="tech-item"><span>GraphQL</span></div>
                 </div>
             </div>
         </div>
@@ -232,111 +283,108 @@
     <section id="projects" class="projects">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="section-line"></div>
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
             </div>
             <div class="projects-grid">
-                <!-- Project 1 - RANDOM IMAGE -->
-                <div class="project-card">
+                <!-- Project 1 -->
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://picsum.photos/600/400?random=10" alt="SecureAuth API" class="project-img">
+                        <div class="project-visual siem">
+                            <div class="visual-grid"></div>
+                        </div>
                         <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" class="project-link" aria-label="View Code">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                                    </svg>
-                                </a>
-                                <a href="#" class="project-link" aria-label="Live Demo">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
-                                    </svg>
-                                </a>
-                            </div>
+                            <a href="#" class="project-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                                </svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="project-info">
-                        <h3 class="project-title">SecureAuth API</h3>
-                        <p class="project-description">
-                            A robust authentication API with JWT implementation, rate limiting, 
-                            and advanced security features including 2FA and OAuth2 integration.
-                        </p>
+                    <div class="project-content">
                         <div class="project-tags">
-                            <span class="project-tag">Node.js</span>
-                            <span class="project-tag">Redis</span>
-                            <span class="project-tag">JWT</span>
-                            <span class="project-tag">Security</span>
+                            <span>Python</span>
+                            <span>ML</span>
+                            <span>Big Data</span>
+                        </div>
+                        <h3 class="project-title">AI-Powered SIEM Platform</h3>
+                        <p class="project-desc">
+                            Enterprise security platform processing 50M+ events daily. 
+                            Features real-time threat detection using machine learning 
+                            models with 99.2% accuracy.
+                        </p>
+                        <div class="project-stats">
+                            <span>⚡ 10ms latency</span>
+                            <span>📊 50M+ events/day</span>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 2 - RANDOM IMAGE -->
-                <div class="project-card">
+                <!-- Project 2 -->
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://picsum.photos/600/400?random=20" alt="VulnScan Pro" class="project-img">
+                        <div class="project-visual zerotrust">
+                            <div class="visual-shield"></div>
+                        </div>
                         <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" class="project-link" aria-label="View Code">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                                    </svg>
-                                </a>
-                                <a href="#" class="project-link" aria-label="Live Demo">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
-                                    </svg>
-                                </a>
-                            </div>
+                            <a href="#" class="project-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                                </svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="project-info">
-                        <h3 class="project-title">VulnScan Pro</h3>
-                        <p class="project-description">
-                            Automated vulnerability scanner for web applications. Detects OWASP Top 10 
-                            vulnerabilities with detailed reporting and remediation suggestions.
-                        </p>
+                    <div class="project-content">
                         <div class="project-tags">
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">Docker</span>
-                            <span class="project-tag">Elastic</span>
-                            <span class="project-tag">Security</span>
+                            <span>Go</span>
+                            <span>Envoy</span>
+                            <span>Istio</span>
+                        </div>
+                        <h3 class="project-title">Zero-Trust Mesh Gateway</h3>
+                        <p class="project-desc">
+                            Service mesh implementing zero-trust architecture with 
+                            automatic mTLS, dynamic authorization, and real-time 
+                            policy enforcement across 500+ microservices.
+                        </p>
+                        <div class="project-stats">
+                            <span>🔒 mTLS everywhere</span>
+                            <span>⚙️ 500+ services</span>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 3 - RANDOM IMAGE -->
-                <div class="project-card">
+                <!-- Project 3 -->
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://picsum.photos/600/400?random=30" alt="CryptoGuard" class="project-img">
+                        <div class="project-visual crypto">
+                            <div class="visual-lock"></div>
+                        </div>
                         <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" class="project-link" aria-label="View Code">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                                    </svg>
-                                </a>
-                                <a href="#" class="project-link" aria-label="Live Demo">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
-                                    </svg>
-                                </a>
-                            </div>
+                            <a href="#" class="project-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                                </svg>
+                            </a>
                         </div>
                     </div>
-                    <div class="project-info">
-                        <h3 class="project-title">CryptoGuard</h3>
-                        <p class="project-description">
-                            End-to-end encrypted messaging platform with perfect forward secrecy. 
-                            Features include secure file sharing and zero-knowledge architecture.
-                        </p>
+                    <div class="project-content">
                         <div class="project-tags">
-                            <span class="project-tag">React</span>
-                            <span class="project-tag">Go</span>
-                            <span class="project-tag">WebRTC</span>
-                            <span class="project-tag">Cryptography</span>
+                            <span>Rust</span>
+                            <span>Cryptography</span>
+                            <span>P2P</span>
+                        </div>
+                        <h3 class="project-title">Quantum-Resistant Protocol</h3>
+                        <p class="project-desc">
+                            Post-quantum cryptographic messaging protocol with 
+                            perfect forward secrecy. Implemented in Rust with 
+                            formal verification of security properties.
+                        </p>
+                        <div class="project-stats">
+                            <span>🔐 PQ Crypto</span>
+                            <span>✓ Formally Verified</span>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
@@ -345,84 +393,72 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="section-line"></div>
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Let's Build <span class="highlight">Together</span></h2>
             </div>
-            <div class="contact-content">
+            <div class="contact-wrapper">
                 <div class="contact-info">
-                    <h3 class="contact-subtitle">Let's work together</h3>
-                    <p class="contact-text">
-                        I'm currently open for new opportunities and interesting projects. 
-                        Whether you need a security audit or secure application development—I'd love to hear from you.
-                    </p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                                    <polyline points="22,6 12,13 2,6"/>
-                                </svg>
+                    <div class="contact-card">
+                        <h3>Start a conversation</h3>
+                        <p>
+                            Have a project in mind or need a security audit? 
+                            I'm always open to discussing new opportunities, 
+                            creative ideas, or ways to help your business 
+                            grow securely.
+                        </p>
+                        <div class="contact-methods">
+                            <a href="njorogegrace471@gmail.com" class="contact-method">
+                                <div class="method-icon">📧</div>
+                                <div class="method-details">
+                                    <span class="method-label">Email</span>
+                                    <span class="method-value">njorogegrace471@gmail.com</span><br>
+                                   <span class="method-label">Phone stat-number</span>
+                                    <span class="method-value">+254 702 264 609</span>
+                                </div>
+                            </a>
+                            <div class="contact-method">
+                                <div class="method-icon">📍</div>
+                                <div class="method-details">
+                                    <span class="method-label">Location</span>
+                                    <span class="method-value">Kenya,Nairobi</span>
+                                </div>
                             </div>
-                            <span>t54504995@gmail.com</span>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                                    <circle cx="12" cy="10" r="3"/>
-                                </svg>
+                            <div class="contact-method">
+                                <div class="method-icon">🕐</div>
+                                <div class="method-details">
+                                    <span class="method-label">Availability</span>
+                                    <span class="method-value">Mon - Fri, 9AM - 6PM PST</span>
+                                </div>
                             </div>
-                            <span>San Francisco, CA</span>
                         </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="#" class="social-link" aria-label="GitHub">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                            </svg>
-                        </a>
-                        <a href="#" class="social-link" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                            </svg>
-                        </a>
-                        <a href="#" class="social-link" aria-label="Twitter">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
-                            </svg>
-                        </a>
                     </div>
                 </div>
-
-               <!-- Contact Section - Updated Form -->
-<div class="contact-form-wrapper">
-    <form class="contact-form" id="contact-form" action="http://localhost:3000/api/contact" method="POST">
-        <div class="form-group">
-            <label for="name" class="form-label">Name</label>
-            <input type="text" id="name" name="name" class="form-input" required placeholder="John Doe">
-        </div>
-        <div class="form-group">
-            <label for="email" class="form-label">Email</label>
-            <input type="email" id="email" name="email" class="form-input" required placeholder="john@example.com">
-        </div>
-        <div class="form-group">
-            <label for="subject" class="form-label">Subject</label>
-            <input type="text" id="subject" name="subject" class="form-input" required placeholder="Project Inquiry">
-        </div>
-        <div class="form-group">
-            <label for="message" class="form-label">Message</label>
-            <textarea id="message" name="message" class="form-textarea" rows="5" required placeholder="Tell me about your project..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-full">
-            <span>Send Message</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="22" y1="2" x2="11" y2="13"/>
-                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-            </svg>
-        </button>
-    </form>
-</div>
-
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" required placeholder=" ">
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </form>
             </div>
         </div>
     </section>
@@ -431,22 +467,34 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p class="footer-text">
-                    Designed & Built by <span class="footer-accent">Grace Team</span>
-                </p>
-                <p class="footer-copyright">
-                    &copy; 2026 All rights reserved.
-                </p>
+                <div class="footer-brand">
+                    <span class="logo-bracket">&lt;</span>GN<span class="logo-bracket">/&gt;</span>
+                    <p>Building secure digital futures.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Grace Njoroge. Crafted with precision & security.</p>
             </div>
         </div>
     </footer>
-
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="18 15 12 9 6 15"/>
-        </svg>
-    </button>
 
     <script src="js/main.js"></script>
 </body>
